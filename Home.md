@@ -2,7 +2,7 @@
 <table>
     <td>
         <a href="API-Documentation">
-            <img src="https://github.com/marionleborgne/cloudbrain/wiki/images/api.png"/>
+            <img src="https://raw.githubusercontent.com/marionleborgne/cloudbrain/master/wiki/images/api.png"/>
         </a>
     </td>
     <td>

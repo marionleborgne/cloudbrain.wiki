@@ -72,7 +72,6 @@ Timestamp values must be in ms.
 ```
 
 # Tag aggregates
-Aggregates types can be one of [`average`, `min`, `max`]
 
 ### Get all aggregates
 * Method: `GET`

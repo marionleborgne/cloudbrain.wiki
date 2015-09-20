@@ -75,7 +75,7 @@ Timestamp values must be in ms.
 
 ## Get all tags
 * Method: `GET`
-* URL: `/api/v1.0/tags`
+* URL: `/api/v1.0/users/<user_id>/tags`
 * Params: `None`
 * Body: `None`
 * Response body:
@@ -107,7 +107,7 @@ Timestamp values must be in ms.
 
 
 ## Get a specific tag
-* Request: `GET /api/v1.0/tags/<tag_id>`
+* Request: `GET /api/v1.0/users/<user_id>/tags/<tag_id>`
 * Returns:
 ```
   {
@@ -125,7 +125,7 @@ Timestamp values must be in ms.
 
 ### Get all aggregates
 * Method: `GET`
-* URL: `api/v1.0/tags/<tag_id>/aggregates`
+* URL: `api/v1.0/users/<user_id>/tags/<tag_id>/aggregates`
 * Params: `None`
 * Body: `None`
 * Response body:

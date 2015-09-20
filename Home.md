@@ -8,7 +8,7 @@
     </td>
     <td>
          <h3><a href="API-Documentation">API Documentation</a></h3>
-         <p>Learn how to use cloudbrain's API endpoints.</p>
+         <p>Learn how to use cloudbrain's REST API.</p>
     </td>
     </tr>
 

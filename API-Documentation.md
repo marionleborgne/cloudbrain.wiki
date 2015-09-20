@@ -4,7 +4,8 @@
 
 
 ## Get all tags
-`GET /api/v1.0/tags`
+* Request: `GET /api/v1.0/tags`
+* Return value:
 ```
 [
   {

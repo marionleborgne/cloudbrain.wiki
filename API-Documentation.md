@@ -75,9 +75,8 @@ Timestamp values must be in ms.
 ## Retrieve all tags
 * Method: `GET`
 * URL: `/api/v1.0/users/<user_id>/tags`
-* Params: `None`
-* Body: [Optional] If not specified, all tags will be returned. Otherwise you can pass `tag_name` to narrow down the results.
-``` {'tag_name' : <string>} ```
+* Params: [Optional] If not specified, all tags will be returned. Otherwise you can pass `tag_name (string)` to narrow down the results.
+* Body: `None`
 * Response body:
 ```
 [

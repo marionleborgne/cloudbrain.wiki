@@ -3,7 +3,7 @@
     <tr>
     <td>
         <a href="API-Documentation">
-            <img src="https://raw.githubusercontent.com/marionleborgne/cloudbrain/master/wiki/images/api.png" width="50" height="50/>
+            <img src="https://raw.githubusercontent.com/marionleborgne/cloudbrain/master/wiki/images/api.png" width="50" height="50"/>
         </a>
     </td>
     <td>

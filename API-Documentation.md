@@ -13,7 +13,7 @@
     "tag_name": "label_1",
     "user_id": "octopicorn",
     "metadata": {
-       "example": "the metadata field can contain any key / value pairs that you need"
+       "example": "the metadata field can contain anything"
      }
   }
 ```
@@ -37,7 +37,7 @@
     "tag_name": "label_1",
     "user_id": "octopicorn",
     "metadata": {
-       "example": "the metadata field can contain any key / value pairs that you need"
+       "example": "the metadata field can contain anything"
      }
   },
   {
@@ -47,7 +47,7 @@
     "tag_name": "label_2",
     "user_id": "octopicorn",
     "metadata": {
-       "example": "the metadata field can contain any key / value pairs that you need"
+       "example": "the metadata field can contain anything"
      }
   }
 ]
@@ -65,7 +65,7 @@
     "tag_name": "label_1",
     "user_id": "octopicorn",
     "metadata": {
-       "example": "the metadata field can contain any key / value pairs that you need"
+       "example": "the metadata field can contain anything"
      }
   }
 ```

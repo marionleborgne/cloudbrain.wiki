@@ -62,7 +62,6 @@ Timestamp values must be in ms.
     "end": <timestamp>,
     "start": <timestamp>,
     "tag_name": <string>,
-    "user_id": <uuid>,
     "metadata": {
        "example": "the metadata field can contain anything"
      }

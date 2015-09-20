@@ -5,7 +5,7 @@
 
 ## Get all tags
 * Request: `GET /api/v1.0/tags`
-* Return value:
+* Returns:
 ```
 [
   {
@@ -27,3 +27,17 @@
 ]
 ```
 
+
+## Get a specific tag
+* Request: `GET /api/v1.0/tags/<tag_id>`
+* Returns:
+```
+  {
+    "end": 1442714821151,
+    "tag_id": <tag_id>,
+    "start": 1442714821151,
+    "tag_name": "label1",
+    "user_id": "octopicorn",
+    "metadata": {}
+  }
+```

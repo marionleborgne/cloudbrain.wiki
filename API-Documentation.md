@@ -130,7 +130,7 @@ Aggregates types:
 ### Get all aggregates
 * Method: `GET`
 * URL: `api/v1.0/users/<user_id>/tags/<tag_id>/aggregates`
-* Params: `None`
+* Params: (optional) you can filter by `device_id` (string), `device_type` (string) and `metric`(string)
 * Body: `None`
 * Response body:
 ```

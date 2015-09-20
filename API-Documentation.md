@@ -8,10 +8,10 @@
 * Body: 
 ```
   {
-    "end": 1442714821151,
-    "start": 1442714821151,
-    "tag_name": "label_1",
-    "user_id": "octopicorn",
+    "end": <timestamp>,
+    "start": <timestamp>,
+    "tag_name": <string>,
+    "user_id": <uuid>,
     "metadata": {
        "example": "the metadata field can contain anything"
      }
@@ -31,21 +31,22 @@
 ```
 [
   {
-    "end": 1442714821151,
-    "tag_id": "c1f6e1f2-c964-48c0-8cdd-fafe8336190b",
-    "start": 1442714821151,
-    "tag_name": "label_1",
-    "user_id": "octopicorn",
+    "end": <timestamp>,
+    "start": <timestamp>,
+    "tag_name": <string>,
+    "user_id": <uuid>,
     "metadata": {
        "example": "the metadata field can contain anything"
      }
   },
+
+     ...
+
   {
-    "end": 1442714821151,
-    "tag_id": "c1f6e1f2-c964-48c0-8cdd-fafe83361977",
-    "start": 1442714821151,
-    "tag_name": "label_2",
-    "user_id": "octopicorn",
+    "end": <timestamp>,
+    "start": <timestamp>,
+    "tag_name": <string>,
+    "user_id": <uuid>,
     "metadata": {
        "example": "the metadata field can contain anything"
      }
@@ -59,15 +60,32 @@
 * Returns:
 ```
   {
-    "end": 1442714821151,
-    "tag_id": <tag_id>,
-    "start": 1442714821151,
-    "tag_name": "label_1",
-    "user_id": "octopicorn",
+    "end": <timestamp>,
+    "start": <timestamp>,
+    "tag_name": <string>,
+    "user_id": <uuid>,
     "metadata": {
        "example": "the metadata field can contain anything"
      }
   }
+```
+
+# Aggregates
+
+## Get all aggregates
+
+* Method: `GET`
+* URL: `api/v1.0/tags/aggregates`
+* Params: `None`
+* Body: `None`
+* Response body:
+```
+{
+  tag_name: <string>,
+  metric: <string>,
+  start: <timestamp>,
+  end: <timestamp>
+}
 ```
 
 # Notes

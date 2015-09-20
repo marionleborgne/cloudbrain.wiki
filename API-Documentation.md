@@ -146,7 +146,7 @@ Get all data aggregates for a specific user and tag. Filtered by device_id, devi
 [
  {
   "id": <uuid>,
-  "type": "avg"
+  "type": "avg",
   "value": <float>,
   "metric": <string>,
   "start": <timestamp>,
@@ -155,7 +155,7 @@ Get all data aggregates for a specific user and tag. Filtered by device_id, devi
   ...
  {
   "id": <uuid>,
-  "type": "avg"
+  "type": "avg",
   "value": <float>,
   "metric": <string>,
   "start": <timestamp>,

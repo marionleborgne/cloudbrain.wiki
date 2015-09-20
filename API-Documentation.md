@@ -1,6 +1,6 @@
 # Tags
 ## Create new tag
-<timestamp> values must be in ms.
+Timestamp values must be in ms.
 * Method: `POST`
 * URL: `/api/v1.0/tags`
 * Params: `None`

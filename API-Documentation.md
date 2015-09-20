@@ -9,13 +9,13 @@
 ```
 [
  {
-   "user_id": <uuid>,
-   "user_name": <string>
+   "id": <uuid>,
+   "name": <string>
  },
    ...
  {
-   "user_id": <uuid>,
-   "user_name": <string>
+   "id": <uuid>,
+   "name": <string>
  }
 ]
 ```
@@ -28,8 +28,8 @@
 * Return body:
 ```
 {
-  "user_id": <uuid>,
-   "user_name": <string>
+  "id": <user_id>,
+   "name": <string>
 }
 
 ```
@@ -39,11 +39,11 @@
 * Params: `None`
 * Body: 
 ```
-{"user_name": <string>}
+{"name": <string>}
 ```
 * Return body:
 ```
-{"user_id": <uuid>}
+{"id": <uuid>}
 
 ```
 
@@ -123,6 +123,11 @@ Timestamp values must be in ms.
 
 # Tag aggregates
 
+Aggregates types:
+* `avg`
+* `max`
+* `min`
+
 ### Get all aggregates
 * Method: `GET`
 * URL: `api/v1.0/users/<user_id>/tags/<tag_id>/aggregates`
@@ -130,14 +135,63 @@ Timestamp values must be in ms.
 * Body: `None`
 * Response body:
 ```
+[
+ {
+  "id": <uuid>,
+  "type": "avg"
+  "value": <float>,
+  "metric": <string>,
+  "start": <timestamp>,
+  "end": <timestamp>
+ },
+  ...
+ {
+  "id": <uuid>,
+  "type": "avg"
+  "value": <float>,
+  "metric": <string>,
+  "start": <timestamp>,
+  "end": <timestamp>
+ }
+]
+```
+
+### Get a specific data aggregate
+* Method: `GET`
+* URL: `api/v1.0/users/<user_id>/tags/<tag_id>/aggregates/<aggregate_id>`
+* Params: `None`
+* Body: `None`
+* Response body:
+```
 {
-  "aggregate_id": <uuid>,
-  "aggregate_type": "sum"
+  "id": <uuid>,
+  "type": "avg"
+  "value": <float>,
   "metric": <string>,
   "start": <timestamp>,
   "end": <timestamp>
 }
 ```
+
+## Create aggregate
+* Method: `POST`
+* URL: `api/v1.0/users/<user_id>/tags/<tag_id>/aggregates`
+* Params: `None`
+* Body: 
+```
+{
+  "type": "avg"
+  "value": <float>,
+  "metric": <string>,
+  "start": <timestamp>,
+  "end": <timestamp>
+}
+```
+* Response body:
+```
+{id: "c1f6e1f2-c964-48c0-8cdd-fafe8336190b"}
+```
+
 
 # Notes
 * [Designing a REST API with Flask](http://blog.miguelgrinberg.com/post/designing-a-restful-api-with-python-and-flask)

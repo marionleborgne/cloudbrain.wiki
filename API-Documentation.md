@@ -131,6 +131,7 @@ Timestamp values must be in ms.
 * Response body:
 ```
 {
+  "aggregate_id": <uuid>,
   "aggregate_type": "sum"
   "metric": <string>,
   "start": <timestamp>,

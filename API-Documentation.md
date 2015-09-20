@@ -76,7 +76,8 @@ Timestamp values must be in ms.
 * Method: `GET`
 * URL: `/api/v1.0/users/<user_id>/tags`
 * Params: `None`
-* Body: `None`
+* Body: [Optional] If not specified, all tags will be returned. Otherwise you can pass `tag_name` to narrow down the results.
+``` {'tag_name' : <string>} ```
 * Response body:
 ```
 [
@@ -132,7 +133,7 @@ Get all data aggregates for a specific user and tag. Filtered by device_id, devi
 * Method: `GET`
 * URL: `api/v1.0/users/<user_id>/tags/<tag_id>/aggregates`
 * Params: None
-* Body: 
+* Body: [Optional] If not specified, all aggregates will be returned. Otherwise you can pass `device_id`, `device_type`, and/or a list of `metrics` to narrow down the results.
 ```
 {
   'device_id' : <string>,

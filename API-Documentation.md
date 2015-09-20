@@ -128,10 +128,18 @@ Aggregates types:
 * `min`
 
 ### Get all aggregates
+Get all data aggregates for a specific user and tag. Filtered by device_id, device_types, and metric.
 * Method: `GET`
 * URL: `api/v1.0/users/<user_id>/tags/<tag_id>/aggregates`
-* Params: (optional) you can filter by `device_id` (string), `device_type` (string) and `metric`(string)
-* Body: `None`
+* Params: None
+* Body: 
+```
+{
+  'device_id' : <string>,
+  'device_type': <string>,
+  'metrics': [<string>, ..., <string>]
+}
+```
 * Response body:
 ```
 [

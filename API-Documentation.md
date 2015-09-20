@@ -81,6 +81,7 @@ Timestamp values must be in ms.
 ```
 [
   {
+    "tag_id": <string>,
     "end": <timestamp>,
     "start": <timestamp>,
     "tag_name": <string>,
@@ -93,6 +94,7 @@ Timestamp values must be in ms.
      ...
 
   {
+    "tag_id": <string>,
     "end": <timestamp>,
     "start": <timestamp>,
     "tag_name": <string>,
@@ -110,6 +112,7 @@ Timestamp values must be in ms.
 * Returns:
 ```
   {
+    "tag_id": <string>,
     "end": <timestamp>,
     "start": <timestamp>,
     "tag_name": <string>,

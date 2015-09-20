@@ -165,7 +165,7 @@ Get all data aggregates for a specific user and tag. Filtered by device_id, devi
 ```
 
 ## Retrieve a specific data aggregate 
-Not implemented. Pushed to a later release.
+*Not implemented. Pushed to a later release.*
 * Method: `GET`
 * URL: `api/v1.0/users/<user_id>/tags/<tag_id>/aggregates/<aggregate_id>`
 * Params: `None`
@@ -183,7 +183,7 @@ Not implemented. Pushed to a later release.
 ```
 
 ## Create aggregate 
-Not implemented. Pushed to a later release.
+*Not implemented. Pushed to a later release.*
 * Method: `POST`
 * URL: `api/v1.0/users/<user_id>/tags/<tag_id>/aggregates`
 * Params: `None`

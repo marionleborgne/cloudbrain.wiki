@@ -72,7 +72,7 @@ Timestamp values must be in ms.
 {"tag_id": "c1f6e1f2-c964-48c0-8cdd-fafe8336190b"}
 ```
 
-## Get all tags
+## Retrieve all tags
 * Method: `GET`
 * URL: `/api/v1.0/users/<user_id>/tags`
 * Params: `None`
@@ -106,7 +106,7 @@ Timestamp values must be in ms.
 ```
 
 
-## Get a specific tag
+## Retrieve a specific tag
 * Request: `GET /api/v1.0/users/<user_id>/tags/<tag_id>`
 * Returns:
 ```
@@ -128,7 +128,7 @@ Aggregates types:
 * `max`
 * `min`
 
-### Get all aggregates
+## Get all aggregates
 Get all data aggregates for a specific user and tag. Filtered by device_id, device_types, and metric.
 * Method: `GET`
 * URL: `api/v1.0/users/<user_id>/tags/<tag_id>/aggregates`
@@ -164,7 +164,7 @@ Get all data aggregates for a specific user and tag. Filtered by device_id, devi
 ]
 ```
 
-### Get a specific data aggregate
+## Retrieve a specific data aggregate
 * Method: `GET`
 * URL: `api/v1.0/users/<user_id>/tags/<tag_id>/aggregates/<aggregate_id>`
 * Params: `None`

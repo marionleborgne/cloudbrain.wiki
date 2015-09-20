@@ -1,10 +1,60 @@
+
+# Users
+## Retrieve all users
+* Method: `GET`
+* URL: `/api/v1.0/users`
+* Params: `None`
+* Body: `None`
+* Return body:
+```
+[
+ {
+   "user_id": <uuid>,
+   "user_name": <string>
+ },
+   ...
+ {
+   "user_id": <uuid>,
+   "user_name": <string>
+ }
+]
+```
+
+## Retrieve a specific user
+* Method: `GET`
+* URL: `/api/v1.0/users/<user_id>`
+* Params: `None`
+* Body: `None`
+* Return body:
+```
+{
+  "user_id": <uuid>,
+   "user_name": <string>
+}
+
+```
+## Create a user
+* Method: `POST`
+* URL: `/api/v1.0/users`
+* Params: `None`
+* Body: 
+```
+{"user_name": <string>}
+```
+* Return body:
+```
+{"user_id": <uuid>}
+
+```
+
+
 # Tags
 Tags are a way to label sensor data between a `start` and `end` date.
 
 ## Create new tag
 Timestamp values must be in ms.
 * Method: `POST`
-* URL: `/api/v1.0/tags`
+* URL: `/api/v1.0/users/<user_id>/tags`
 * Params: `None`
 * Body: 
 ```

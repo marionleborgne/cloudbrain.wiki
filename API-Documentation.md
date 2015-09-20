@@ -1,4 +1,6 @@
 # Tags
+Tags are a way to label sensor data between a `start` and `end` date.
+
 ## Create new tag
 Timestamp values must be in ms.
 * Method: `POST`
@@ -69,21 +71,21 @@ Timestamp values must be in ms.
   }
 ```
 
-# Aggregates
+# Tag aggregates
+Aggregates types can be one of [`average`, `min`, `max`]
 
-## Get all aggregates
-
+### Get all aggregates
 * Method: `GET`
-* URL: `api/v1.0/tags/aggregates`
+* URL: `api/v1.0/tags/<tag_id>/aggregates`
 * Params: `None`
 * Body: `None`
 * Response body:
 ```
 {
-  tag_name: <string>,
-  metric: <string>,
-  start: <timestamp>,
-  end: <timestamp>
+  "aggregate_type": "sum"
+  "metric": <string>,
+  "start": <timestamp>,
+  "end": <timestamp>
 }
 ```
 

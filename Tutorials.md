@@ -28,4 +28,4 @@ Then install liblo through brew
 * Start storing data: `python cloudbrain/subscribers/cassandra_pika_subscriber.py`
 
 ## You're good to go
-Check out the other sections of the wiki :-)
+Check out the other sections of the wiki :grin: 

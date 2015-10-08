@@ -2,7 +2,7 @@
     <tr>
     <td>
         <a href="1.-Setup">
-            <img src="https://raw.githubusercontent.com/marionleborgne/cloudbrain/master/wiki/images/setup.png" width="70" height="60"/>
+            <img src="https://raw.githubusercontent.com/marionleborgne/cloudbrain/master/wiki/images/setup.png" width="80" height="60"/>
         </a>
     </td>
     <td>

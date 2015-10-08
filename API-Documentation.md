@@ -1,51 +1,6 @@
+# Data
+Get data from a wearable device, for a specific metric and user.
 
-# Users
-## Retrieve all users
-* Method: `GET`
-* URL: `/api/v1.0/users`
-* Params: `None`
-* Body: `None`
-* Return body:
-```
-[
- {
-   "id": <uuid>,
-   "name": <string>
- },
-   ...
- {
-   "id": <uuid>,
-   "name": <string>
- }
-]
-```
-
-## Retrieve a specific user
-* Method: `GET`
-* URL: `/api/v1.0/users/<user_id>`
-* Params: `None`
-* Body: `None`
-* Return body:
-```
-{
-  "id": <user_id>,
-   "name": <string>
-}
-
-```
-## Create a user
-* Method: `POST`
-* URL: `/api/v1.0/users`
-* Params: `None`
-* Body: 
-```
-{"name": <string>}
-```
-* Return body:
-```
-{"id": <uuid>}
-
-```
 
 
 # Tags
@@ -165,7 +120,6 @@ Aggregates types:
 ```
 
 ## Retrieve a specific data aggregate 
-*Not implemented. Pushed to a later release.*
 * Method: `GET`
 * URL: `api/v1.0/users/<user_id>/tags/<tag_id>/aggregates/<aggregate_id>`
 * Params: `None`
@@ -183,7 +137,6 @@ Aggregates types:
 ```
 
 ## Create aggregate 
-*Not implemented. Pushed to a later release.*
 * Method: `POST`
 * URL: `api/v1.0/users/<user_id>/tags/<tag_id>/aggregates`
 * Params: `None`

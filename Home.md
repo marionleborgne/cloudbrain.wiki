@@ -1,5 +1,16 @@
-
 <table>
+    <tr>
+    <td>
+        <a href="API-Documentation">
+            <img src="https://raw.githubusercontent.com/marionleborgne/cloudbrain/master/wiki/images/setup.png" width="60" height="60"/>
+        </a>
+    </td>
+    <td>
+         <h3><a href="Setup">Setup</a></h3>
+         <p>Learn how to setup Cloudbrain. Do that before checking out the other sections.</p>
+    </td>
+    </tr>
+
     <tr>
     <td>
         <a href="API-Documentation">

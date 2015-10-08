@@ -7,7 +7,7 @@
     </td>
     <td>
          <h3><a href="Setup">Setup</a></h3>
-         <p>Learn how to setup Cloudbrain. Do that before checking out the other sections.</p>
+         <p>Learn how to setup Cloudbrain. Recommended before going through the other sections.</p>
     </td>
     </tr>
 

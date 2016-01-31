@@ -2,7 +2,7 @@
     <tr>
     <td>
         <a href="1.-Setup">
-            <img src="https://raw.githubusercontent.com/marionleborgne/cloudbrain/master/wiki/images/setup.png" width="80" height="60"/>
+            <img src="https://raw.githubusercontent.com/marionleborgne/cloudbrain/master/wiki/images/setup.png" width="60" height="60"/>
         </a>
     </td>
     <td>
@@ -33,6 +33,14 @@
          <h3><a href="3.-Tutorials"> Tutorials </a></h3>
          <p>Learn how to use cloudbrain and how to build new modules.</p>
     </td>
+    <td>
+        <a href="3.-Tutorials">
+            <img src="https://raw.githubusercontent.com/marionleborgne/cloudbrain/master/docs/images/brain-black.png" width="60" height="60"/>
+        </a>
+    </td>
+    <td>
+         <h3><a href="4.-About-Cloudbrain"> About Cloudbrain </a></h3>
+         <p>Learn more about Cloudbrain and the Exploratorium exhibit.</p>
+    </td>
     </tr>
-
 </table>

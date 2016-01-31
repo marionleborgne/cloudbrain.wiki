@@ -38,6 +38,8 @@
             <img src="https://raw.githubusercontent.com/marionleborgne/cloudbrain/master/docs/images/brain-black.png" width="60" height="60"/>
         </a>
     </td>
+
+   <tr>
     <td>
          <h3><a href="4.-About-Cloudbrain"> About Cloudbrain </a></h3>
          <p>Learn more about Cloudbrain and the Exploratorium exhibit.</p>

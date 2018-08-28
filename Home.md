@@ -1,34 +1,26 @@
-<table>
-    <tr>
-    <td>
-        <a href="1.-Setup">
-            <img src="https://raw.githubusercontent.com/marionleborgne/cloudbrain/master/wiki/images/setup.png" width="70" height="60"/>
-        </a>
-    </td>
-    <td>
-         <h3><a href="1.-Setup">Setup</a></h3>
-         <p>Learn how to setup Cloudbrain. Recommended before going through the other sections.</p>
-    </td>
-    </tr>
-    <td>
-        <a href="3.-Tutorials">
-            <img src="https://raw.githubusercontent.com/marionleborgne/cloudbrain/master/wiki/images/tutorials.png" width="60" height="60"/>
-        </a>
-    </td>
-    <td>
-         <h3><a href="3.-Tutorials"> Tutorials </a></h3>
-         <p>Learn how to use cloudbrain and how to build new modules.</p>
-    </td>
-    </tr>
-   <tr>
-    <td>
-        <a href="4.-About-Cloudbrain">
-            <img src="https://raw.githubusercontent.com/marionleborgne/cloudbrain/master/docs/images/brain-black.png" width="70" height="60"/>
-        </a>
-     </td>
-     <td>
-         <h3><a href="4.-About-Cloudbrain"> About Cloudbrain </a></h3>
-         <p>Learn more about Cloudbrain and the Exploratorium exhibit.</p>
-     </td>
-    </tr>
-</table>
+# About Cloudbrain
+
+## Cloudbrain @ [The Exploratorium](http://www.exploratorium.edu) of San Francisco
+CloudBrain was in use at the Exploratorium as part of the Exhibit called [Cognitive Technologies](http://www.exploratorium.edu/press-office/press-releases/new-exhibition-understanding-influencing-brain-activity-opens). 
+
+[William](http://github.com/flysonic10) wrote an [article about our work for the the Exploratorium Exhibit](http://willmakesthings.com/cognitive-technologies-the-exploratorium).
+
+All the EEG headsets in the exhibit are sending data to CloudBrain. This data is being routed to booths where visitors can control different things with their brain. For visitors who are willing to share their data, CloudBrain computes aggregates and displays a baseline of the average brain. On the central screen, visitors can see everyone else's live EEG data. Each radar chart shows the state of the main brainwaves (alpha, beta, theta, gamma, delta). This is particularly interesting to see how one's brain compares to others, or to understand how it reacts to different stimuli.
+
+Over 30 people played a role in the project, many of them building insanely awesome booths connected to CloudBrain: 3D-printed lighted flowers, Virtual Reality rock levitation, EEG/Heart Rate Variability correlation, and EEG reactive light tables, a brain-controlled robotic arm, 3D brain reconstructions, and fMRI algorithms. It. Was. Awesome.
+
+Many thanks to:
+* [William](http://github.com/flysonic10)
+* [James](https://github.com/cyb3rnetic)
+* [David](https://github.com/dvidsilva)
+
+## Cloudbrain's data visualizations
+
+### Aggregated data (bar charts)
+![x](https://raw.githubusercontent.com/marionleborgne/cloudbrain/master/docs/images/data-aggregates.png)
+
+### Live EEG data (radar charts)
+![x](https://raw.githubusercontent.com/marionleborgne/cloudbrain/master/docs/images/radar-charts.png)
+
+### Live EEG data (line charts)
+![x](https://raw.githubusercontent.com/marionleborgne/cloudbrain/master/docs/images/timeserie-data.png)

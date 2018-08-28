@@ -13,14 +13,3 @@ Many thanks to:
 * [William](http://github.com/flysonic10)
 * [James](https://github.com/cyb3rnetic)
 * [David](https://github.com/dvidsilva)
-
-## Cloudbrain's data visualizations
-
-### Aggregated data (bar charts)
-![x](https://raw.githubusercontent.com/marionleborgne/cloudbrain/master/docs/images/data-aggregates.png)
-
-### Live EEG data (radar charts)
-![x](https://raw.githubusercontent.com/marionleborgne/cloudbrain/master/docs/images/radar-charts.png)
-
-### Live EEG data (line charts)
-![x](https://raw.githubusercontent.com/marionleborgne/cloudbrain/master/docs/images/timeserie-data.png)

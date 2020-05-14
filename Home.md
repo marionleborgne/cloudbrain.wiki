@@ -1,5 +1,3 @@
-# About Cloudbrain
-
 ## Cloudbrain @ [The Exploratorium](http://www.exploratorium.edu) of San Francisco
 CloudBrain was in use at the Exploratorium as part of the Exhibit called [Cognitive Technologies](http://www.exploratorium.edu/press-office/press-releases/new-exhibition-understanding-influencing-brain-activity-opens). 
 
@@ -10,6 +8,6 @@ All the EEG headsets in the exhibit are sending data to CloudBrain. This data is
 Over 30 people played a role in the project, many of them building insanely awesome booths connected to CloudBrain: 3D-printed lighted flowers, Virtual Reality rock levitation, EEG/Heart Rate Variability correlation, and EEG reactive light tables, a brain-controlled robotic arm, 3D brain reconstructions, and fMRI algorithms. It. Was. Awesome.
 
 Many thanks to:
-* [William](http://github.com/flysonic10)
-* [James](https://github.com/cyb3rnetic)
+* [William](http://github.com/willwnekowicz)
+* [John](https://github.com/jnaulty)
 * [David](https://github.com/dvidsilva)
